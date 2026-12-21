@@ -1,4 +1,4 @@
-# NetDrift
+# netDrift
 
 A small Python and batch script I made during my internship to check what changed on a switch or router after a PuTTY session.
 
